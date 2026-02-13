@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAKE NUMBER OWNER PANEL</title>
+  
+<style>
+body{
+    background:#000;
+    font-family:monospace;
+    color:#00ff00;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    max-width:400px;
+    margin:auto;
+    padding:10px;
+    text-align:center;
+}
+
+h1{
+    color:red;
+    margin-top:20px;
+    text-shadow:0 0 10px red;
+}
+
+.box{
+    border:2px solid red;
+    margin:15px 0;
+    padding:15px;
+    border-radius:8px;
+    animation:glow 1s infinite alternate;
+}
+
+@keyframes glow{
+    from{box-shadow:0 0 5px red;}
+    to{box-shadow:0 0 20px red;}
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:8px 0;
+    background:black;
+    border:1px solid red;
+    color:#00ff00;
+    text-align:center;
+}
+
+button{
+    padding:10px 15px;
+    background:black;
+    border:1px solid red;
+    color:#00ff00;
+    cursor:pointer;
+}
+
+button:hover{
+    background:red;
+    color:black;
+}
+
+.hidden{
+    display:none;
+}
+
+.small{
+    opacity:0.6;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>FAKE NUMBER OWNER PANEL</h1>
+
+<div class="box">
+<b>Only Owner Or Admin Can Access This Server</b>
+</div>
+
+<div class="box" id="loginBox">
+<h3>Number</h3>
+<input type="password" id="pass" placeholder="Type Password">
+<br>
+<button onclick="checkPass()">ACCESS</button>
+</div>
+
+<div class="box hidden" id="imsiBox">
+<p class="small">Type IMSI Nbr</p>
+<input type="text" maxlength="14" placeholder="Enter 14 Digit Code">
+<input type="text" id="otpField" placeholder="OTP">
+<br>
+<button onclick="otpAction()">OTP Crack</button>
+</div>
+
+<div class="box hidden" id="noteBox">
+<b>NOTE</b>
+<p>
+This Servers Is Under Maintenance <br>
+Please Wait For Few Days
+</p>
+</div>
+
+<div class="box">
+Developd Date: 17-8-2023<br>
+Total Cracked Nbrs: 217<br>
+Users: Only Owner or Admin Access This Page
+</div>
+
+</div>
+
+<script>
+function checkPass(){
+    var p = document.getElementById("pass").value;
+    if(p === "SdIsOld"){
+        document.getElementById("loginBox").style.display="none";
+        document.getElementById("imsiBox").style.display="block";
+    }else{
+        alert("Access Denied");
+    }
+}
+
+function otpAction(){
+    document.getElementById("otpField").value="Page Not Found";
+    document.getElementById("noteBox").style.display="block";
+}
+</script>
+
+</body>
+</html>
